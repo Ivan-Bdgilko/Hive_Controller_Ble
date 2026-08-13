@@ -4,6 +4,22 @@
 
 Сумісне лише з платами BLE 2.0 або окремо оновленими в сервісному центрі платами. Запланований вихід на ринок — осінь 2026 року.
 
+ - build version : 4.9.173878d-uk
+
+ - build-de version : 4.9.173878d-de
+
+ - build-en version : 4.9.173878d-en
+
+ - build-en-us version : 4.9.173878d-en-us (прошивка англійською мовою з одиницями виміру США)
+
+ - build-es version : 4.9.173878d-es
+
+ - build-fr version : 4.9.173878d-fr
+
+ - build-pl version : 4.9.173878d-pl
+
+ - build-uk version : 4.9.173878d-uk
+
 ### Як оновити прошивку?
 
 1. Скопіюйте файл `apiary.bin` на карту microSD пристрою до папки `/fm` (якщо папки немає, створіть її).
@@ -16,6 +32,7 @@
 Мову інтерфейсу можна вибрати, установивши відповідну версію прошивки:
 
 - English: [En](build-en/apiary.bin)
+- English (US): [En-US](build-en-us/apiary.bin)
 - Українська (Ukrainian): [Uk](build-uk/apiary.bin)
 - Polski (Polish): [Pl](build-pl/apiary.bin)
 - Deutsch (German): [De](build-de/apiary.bin)

@@ -4,6 +4,22 @@ Sprache: [English](README.md) | [Українська](readme.uk.md) | [Deutsch]
 
 Nur mit BLE-2.0-Platinen oder separat von einem Servicezentrum aktualisierten Platinen kompatibel. Die Markteinführung ist für Herbst 2026 geplant.
 
+ - build version : 4.9.173878d-uk
+
+ - build-de version : 4.9.173878d-de
+
+ - build-en version : 4.9.173878d-en
+
+ - build-en-us version : 4.9.173878d-en-us (englischsprachige Firmware mit US-Maßeinheiten)
+
+ - build-es version : 4.9.173878d-es
+
+ - build-fr version : 4.9.173878d-fr
+
+ - build-pl version : 4.9.173878d-pl
+
+ - build-uk version : 4.9.173878d-uk
+
 ### Firmware aktualisieren
 
 1. Die Datei `apiary.bin` in den Ordner `/fm` auf der microSD-Karte des Geräts kopieren (den Ordner anlegen, falls er nicht vorhanden ist).
@@ -16,6 +32,7 @@ Nur mit BLE-2.0-Platinen oder separat von einem Servicezentrum aktualisierten Pl
 Die Sprache der Benutzeroberfläche wird durch Installation der entsprechenden Firmwareversion ausgewählt:
 
 - English: [En](build-en/apiary.bin)
+- English (US): [En-US](build-en-us/apiary.bin)
 - Українська (Ukrainian): [Uk](build-uk/apiary.bin)
 - Polski (Polish): [Pl](build-pl/apiary.bin)
 - Deutsch (German): [De](build-de/apiary.bin)
