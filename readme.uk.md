@@ -4,6 +4,18 @@
 
 Сумісне лише з платами BLE 2.0 або окремо оновленими в сервісному центрі платами. Запланований вихід на ринок — осінь 2026 року.
 
+ - build-de version : 4.9.2e428b-de
+
+ - build-en version : 4.9.2e428b-en
+
+ - build-es version : 4.9.2e428b-es
+
+ - build-fr version : 4.9.2e428b-fr
+
+ - build-pl version : 4.9.2e428b-pl
+
+ - build-uk version : 4.9.2e428b-uk
+
 ### Як оновити прошивку?
 
 1. Скопіюйте файл `apiary.bin` на карту microSD пристрою до папки `/fm` (якщо папки немає, створіть її).
