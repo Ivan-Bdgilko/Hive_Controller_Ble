@@ -4,6 +4,20 @@ Language: [English](README.md) | [Українська](readme.uk.md) | [Deutsch
 
 Compatible only with BLE 2.0 boards or boards upgraded separately by a service center. The planned market launch is autumn 2026.
 
+ - build-de version : 4.9.92d1f86-de
+
+ - build-en version : 4.9.92d1f86-en
+
+ - build-en-us version : 4.9.92d1f86-en-us (English-language firmware with US units of measurement)
+
+ - build-es version : 4.9.92d1f86-es
+
+ - build-fr version : 4.9.92d1f86-fr
+
+ - build-pl version : 4.9.92d1f86-pl
+
+ - build-uk version : 4.9.92d1f86-uk
+
 ### How to update the firmware
 
 1. Copy the `apiary.bin` file to the `/fm` folder on the device's microSD card (create the folder if it does not exist).
@@ -16,6 +30,7 @@ Compatible only with BLE 2.0 boards or boards upgraded separately by a service c
 Select the interface language by installing the corresponding firmware version:
 
 - English: [En](build-en/apiary.bin)
+- English (US): [En-US](build-en-us/apiary.bin)
 - Українська (Ukrainian): [Uk](build-uk/apiary.bin)
 - Polski (Polish): [Pl](build-pl/apiary.bin)
 - Deutsch (German): [De](build-de/apiary.bin)
